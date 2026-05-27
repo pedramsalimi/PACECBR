@@ -1,0 +1,3260 @@
+{
+  "meta": {
+    "total_frames": 399,
+    "ok_frames": 48,
+    "ok_pct": 12.0,
+    "angle_threshold": 25
+  },
+  "joint_stats": {
+    "right_shoulder": {
+      "bad_frames": 25,
+      "bad_pct": 31.2,
+      "mean_diff": -1.2,
+      "max_abs_diff": 94
+    },
+    "right_arm": {
+      "bad_frames": 29,
+      "bad_pct": 36.2,
+      "mean_diff": -18.1,
+      "max_abs_diff": 113
+    },
+    "left_shoulder": {
+      "bad_frames": 25,
+      "bad_pct": 31.2,
+      "mean_diff": 12.9,
+      "max_abs_diff": 85
+    },
+    "left_arm": {
+      "bad_frames": 19,
+      "bad_pct": 23.8,
+      "mean_diff": -15.4,
+      "max_abs_diff": 114
+    },
+    "right_hip": {
+      "bad_frames": 28,
+      "bad_pct": 35.0,
+      "mean_diff": -18.5,
+      "max_abs_diff": 173
+    },
+    "right_leg": {
+      "bad_frames": 22,
+      "bad_pct": 27.5,
+      "mean_diff": 13.6,
+      "max_abs_diff": 171
+    },
+    "left_hip": {
+      "bad_frames": 29,
+      "bad_pct": 36.2,
+      "mean_diff": -19.6,
+      "max_abs_diff": 143
+    },
+    "left_leg": {
+      "bad_frames": 49,
+      "bad_pct": 61.2,
+      "mean_diff": 4.7,
+      "max_abs_diff": 182
+    }
+  },
+  "frames": [
+    {
+      "patient_frame": 0,
+      "instructor_frame": 1271,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": 1,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": 31,
+          "status": "BAD"
+        },
+        "left_shoulder": {
+          "diff": 9,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": -24,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": 92,
+          "status": "BAD"
+        },
+        "right_leg": {
+          "diff": 70,
+          "status": "BAD"
+        },
+        "left_hip": {
+          "diff": -66,
+          "status": "BAD"
+        },
+        "left_leg": {
+          "diff": 25,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 5,
+      "instructor_frame": 294,
+      "mirrored": true,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": 17,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": -53,
+          "status": "BAD"
+        },
+        "left_shoulder": {
+          "diff": 5,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": 18,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": -73,
+          "status": "BAD"
+        },
+        "right_leg": {
+          "diff": 1,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": 96,
+          "status": "BAD"
+        },
+        "left_leg": {
+          "diff": -78,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 10,
+      "instructor_frame": 1271,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": 1,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": 19,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": 9,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": -25,
+          "status": "BAD"
+        },
+        "right_hip": {
+          "diff": 101,
+          "status": "BAD"
+        },
+        "right_leg": {
+          "diff": 41,
+          "status": "BAD"
+        },
+        "left_hip": {
+          "diff": -72,
+          "status": "BAD"
+        },
+        "left_leg": {
+          "diff": 19,
+          "status": "OK"
+        }
+      }
+    },
+    {
+      "patient_frame": 15,
+      "instructor_frame": 294,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": 4,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": 9,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": 14,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": -48,
+          "status": "BAD"
+        },
+        "right_hip": {
+          "diff": 89,
+          "status": "BAD"
+        },
+        "right_leg": {
+          "diff": 51,
+          "status": "BAD"
+        },
+        "left_hip": {
+          "diff": -67,
+          "status": "BAD"
+        },
+        "left_leg": {
+          "diff": 21,
+          "status": "OK"
+        }
+      }
+    },
+    {
+      "patient_frame": 20,
+      "instructor_frame": 696,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": 2,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": 1,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": 2,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": 4,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": -173,
+          "status": "BAD"
+        },
+        "right_leg": {
+          "diff": 69,
+          "status": "BAD"
+        },
+        "left_hip": {
+          "diff": -118,
+          "status": "BAD"
+        },
+        "left_leg": {
+          "diff": 161,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 25,
+      "instructor_frame": 1768,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": 94,
+          "status": "BAD"
+        },
+        "right_arm": {
+          "diff": -9,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": 18,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": 30,
+          "status": "BAD"
+        },
+        "right_hip": {
+          "diff": 14,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": 76,
+          "status": "BAD"
+        },
+        "left_hip": {
+          "diff": 91,
+          "status": "BAD"
+        },
+        "left_leg": {
+          "diff": 9,
+          "status": "OK"
+        }
+      }
+    },
+    {
+      "patient_frame": 30,
+      "instructor_frame": 1837,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": 0,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": -4,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": 10,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": -19,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": -127,
+          "status": "BAD"
+        },
+        "right_leg": {
+          "diff": 18,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": -84,
+          "status": "BAD"
+        },
+        "left_leg": {
+          "diff": 5,
+          "status": "OK"
+        }
+      }
+    },
+    {
+      "patient_frame": 35,
+      "instructor_frame": 200,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": 11,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": -8,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": -14,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": 5,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": 3,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": 83,
+          "status": "BAD"
+        },
+        "left_hip": {
+          "diff": -70,
+          "status": "BAD"
+        },
+        "left_leg": {
+          "diff": 14,
+          "status": "OK"
+        }
+      }
+    },
+    {
+      "patient_frame": 40,
+      "instructor_frame": 200,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": 13,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": -10,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": -13,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": 6,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": -131,
+          "status": "BAD"
+        },
+        "right_leg": {
+          "diff": 10,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": -77,
+          "status": "BAD"
+        },
+        "left_leg": {
+          "diff": 9,
+          "status": "OK"
+        }
+      }
+    },
+    {
+      "patient_frame": 45,
+      "instructor_frame": 200,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": 11,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": -9,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": -12,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": 5,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": -134,
+          "status": "BAD"
+        },
+        "right_leg": {
+          "diff": 10,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": -77,
+          "status": "BAD"
+        },
+        "left_leg": {
+          "diff": 10,
+          "status": "OK"
+        }
+      }
+    },
+    {
+      "patient_frame": 50,
+      "instructor_frame": 200,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": 9,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": -5,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": -12,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": 3,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": -130,
+          "status": "BAD"
+        },
+        "right_leg": {
+          "diff": 6,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": -76,
+          "status": "BAD"
+        },
+        "left_leg": {
+          "diff": 11,
+          "status": "OK"
+        }
+      }
+    },
+    {
+      "patient_frame": 55,
+      "instructor_frame": 608,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": 41,
+          "status": "BAD"
+        },
+        "right_arm": {
+          "diff": -6,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": 85,
+          "status": "BAD"
+        },
+        "left_arm": {
+          "diff": 15,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": -126,
+          "status": "BAD"
+        },
+        "right_leg": {
+          "diff": 0,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": -64,
+          "status": "BAD"
+        },
+        "left_leg": {
+          "diff": 22,
+          "status": "OK"
+        }
+      }
+    },
+    {
+      "patient_frame": 60,
+      "instructor_frame": 200,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": 6,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": -11,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": -12,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": 13,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": -103,
+          "status": "BAD"
+        },
+        "right_leg": {
+          "diff": 16,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": -76,
+          "status": "BAD"
+        },
+        "left_leg": {
+          "diff": 0,
+          "status": "OK"
+        }
+      }
+    },
+    {
+      "patient_frame": 65,
+      "instructor_frame": 1561,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": -64,
+          "status": "BAD"
+        },
+        "right_arm": {
+          "diff": 19,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": 50,
+          "status": "BAD"
+        },
+        "left_arm": {
+          "diff": -3,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": -80,
+          "status": "BAD"
+        },
+        "right_leg": {
+          "diff": 1,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": -74,
+          "status": "BAD"
+        },
+        "left_leg": {
+          "diff": 8,
+          "status": "OK"
+        }
+      }
+    },
+    {
+      "patient_frame": 70,
+      "instructor_frame": 1837,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": -3,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": -13,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": 14,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": -11,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": 2,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": 65,
+          "status": "BAD"
+        },
+        "left_hip": {
+          "diff": -53,
+          "status": "BAD"
+        },
+        "left_leg": {
+          "diff": 37,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 75,
+      "instructor_frame": 1859,
+      "mirrored": true,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": 2,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": -18,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": -16,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": 13,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": -160,
+          "status": "BAD"
+        },
+        "right_leg": {
+          "diff": 122,
+          "status": "BAD"
+        },
+        "left_hip": {
+          "diff": -45,
+          "status": "BAD"
+        },
+        "left_leg": {
+          "diff": -52,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 80,
+      "instructor_frame": 196,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": 7,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": -7,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": -30,
+          "status": "BAD"
+        },
+        "left_arm": {
+          "diff": 10,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": -116,
+          "status": "BAD"
+        },
+        "right_leg": {
+          "diff": 77,
+          "status": "BAD"
+        },
+        "left_hip": {
+          "diff": 56,
+          "status": "BAD"
+        },
+        "left_leg": {
+          "diff": 139,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 85,
+      "instructor_frame": 1756,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": -7,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": 54,
+          "status": "BAD"
+        },
+        "left_shoulder": {
+          "diff": -2,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": -114,
+          "status": "BAD"
+        },
+        "right_hip": {
+          "diff": -28,
+          "status": "BAD"
+        },
+        "right_leg": {
+          "diff": 11,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": 36,
+          "status": "BAD"
+        },
+        "left_leg": {
+          "diff": 175,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 90,
+      "instructor_frame": 796,
+      "mirrored": true,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": 15,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": 11,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": 6,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": -69,
+          "status": "BAD"
+        },
+        "right_hip": {
+          "diff": -133,
+          "status": "BAD"
+        },
+        "right_leg": {
+          "diff": 75,
+          "status": "BAD"
+        },
+        "left_hip": {
+          "diff": -139,
+          "status": "BAD"
+        },
+        "left_leg": {
+          "diff": 176,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 95,
+      "instructor_frame": 329,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": -3,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": -113,
+          "status": "BAD"
+        },
+        "left_shoulder": {
+          "diff": -17,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": 19,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": -125,
+          "status": "BAD"
+        },
+        "right_leg": {
+          "diff": 160,
+          "status": "BAD"
+        },
+        "left_hip": {
+          "diff": 26,
+          "status": "BAD"
+        },
+        "left_leg": {
+          "diff": 166,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 100,
+      "instructor_frame": 1867,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": -14,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": 15,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": 1,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": -33,
+          "status": "BAD"
+        },
+        "right_hip": {
+          "diff": 38,
+          "status": "BAD"
+        },
+        "right_leg": {
+          "diff": 27,
+          "status": "BAD"
+        },
+        "left_hip": {
+          "diff": -78,
+          "status": "BAD"
+        },
+        "left_leg": {
+          "diff": 170,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 105,
+      "instructor_frame": 1875,
+      "mirrored": true,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": -3,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": -2,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": -14,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": 9,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": -36,
+          "status": "BAD"
+        },
+        "right_leg": {
+          "diff": 15,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": -38,
+          "status": "BAD"
+        },
+        "left_leg": {
+          "diff": 86,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 110,
+      "instructor_frame": 88,
+      "mirrored": true,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": -10,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": 12,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": -13,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": -11,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": -77,
+          "status": "BAD"
+        },
+        "right_leg": {
+          "diff": 171,
+          "status": "BAD"
+        },
+        "left_hip": {
+          "diff": -62,
+          "status": "BAD"
+        },
+        "left_leg": {
+          "diff": -41,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 115,
+      "instructor_frame": 189,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": -37,
+          "status": "BAD"
+        },
+        "right_arm": {
+          "diff": -11,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": -7,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": 1,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": -60,
+          "status": "BAD"
+        },
+        "right_leg": {
+          "diff": -49,
+          "status": "BAD"
+        },
+        "left_hip": {
+          "diff": -80,
+          "status": "BAD"
+        },
+        "left_leg": {
+          "diff": 182,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 120,
+      "instructor_frame": 191,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": -27,
+          "status": "BAD"
+        },
+        "right_arm": {
+          "diff": -15,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": -13,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": 2,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": -123,
+          "status": "BAD"
+        },
+        "right_leg": {
+          "diff": 50,
+          "status": "BAD"
+        },
+        "left_hip": {
+          "diff": -7,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": 87,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 125,
+      "instructor_frame": 66,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": -35,
+          "status": "BAD"
+        },
+        "right_arm": {
+          "diff": 6,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": -15,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": -17,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": -101,
+          "status": "BAD"
+        },
+        "right_leg": {
+          "diff": 58,
+          "status": "BAD"
+        },
+        "left_hip": {
+          "diff": -143,
+          "status": "BAD"
+        },
+        "left_leg": {
+          "diff": 127,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 130,
+      "instructor_frame": 190,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": 12,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": -2,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": -21,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": 0,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": -60,
+          "status": "BAD"
+        },
+        "right_leg": {
+          "diff": 42,
+          "status": "BAD"
+        },
+        "left_hip": {
+          "diff": -84,
+          "status": "BAD"
+        },
+        "left_leg": {
+          "diff": 11,
+          "status": "OK"
+        }
+      }
+    },
+    {
+      "patient_frame": 135,
+      "instructor_frame": 82,
+      "mirrored": true,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": -22,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": -1,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": 28,
+          "status": "BAD"
+        },
+        "left_arm": {
+          "diff": 8,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": -111,
+          "status": "BAD"
+        },
+        "right_leg": {
+          "diff": 155,
+          "status": "BAD"
+        },
+        "left_hip": {
+          "diff": -54,
+          "status": "BAD"
+        },
+        "left_leg": {
+          "diff": -59,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 140,
+      "instructor_frame": 65,
+      "mirrored": true,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": -17,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": -34,
+          "status": "BAD"
+        },
+        "left_shoulder": {
+          "diff": -42,
+          "status": "BAD"
+        },
+        "left_arm": {
+          "diff": 14,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": -33,
+          "status": "BAD"
+        },
+        "right_leg": {
+          "diff": 60,
+          "status": "BAD"
+        },
+        "left_hip": {
+          "diff": -38,
+          "status": "BAD"
+        },
+        "left_leg": {
+          "diff": -44,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 145,
+      "instructor_frame": 1875,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": -40,
+          "status": "BAD"
+        },
+        "right_arm": {
+          "diff": 39,
+          "status": "BAD"
+        },
+        "left_shoulder": {
+          "diff": -8,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": -6,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": 86,
+          "status": "BAD"
+        },
+        "right_leg": {
+          "diff": 6,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": 53,
+          "status": "BAD"
+        },
+        "left_leg": {
+          "diff": -11,
+          "status": "OK"
+        }
+      }
+    },
+    {
+      "patient_frame": 150,
+      "instructor_frame": 1875,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": -26,
+          "status": "BAD"
+        },
+        "right_arm": {
+          "diff": 68,
+          "status": "BAD"
+        },
+        "left_shoulder": {
+          "diff": -10,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": -2,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": 38,
+          "status": "BAD"
+        },
+        "right_leg": {
+          "diff": 58,
+          "status": "BAD"
+        },
+        "left_hip": {
+          "diff": 0,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -67,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 155,
+      "instructor_frame": 1872,
+      "mirrored": true,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": -2,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": 0,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": -3,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": 6,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": 5,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": 50,
+          "status": "BAD"
+        },
+        "left_hip": {
+          "diff": 4,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": 177,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 160,
+      "instructor_frame": 76,
+      "mirrored": true,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": -5,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": -2,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": -2,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": -3,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": 4,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": 54,
+          "status": "BAD"
+        },
+        "left_hip": {
+          "diff": 1,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": 6,
+          "status": "OK"
+        }
+      }
+    },
+    {
+      "patient_frame": 165,
+      "instructor_frame": 1867,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": -14,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": 37,
+          "status": "BAD"
+        },
+        "left_shoulder": {
+          "diff": -4,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": -6,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": 4,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": -2,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": 2,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -14,
+          "status": "OK"
+        }
+      }
+    },
+    {
+      "patient_frame": 170,
+      "instructor_frame": 1867,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": -32,
+          "status": "BAD"
+        },
+        "right_arm": {
+          "diff": 81,
+          "status": "BAD"
+        },
+        "left_shoulder": {
+          "diff": 18,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": -42,
+          "status": "BAD"
+        },
+        "right_hip": {
+          "diff": 4,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": -5,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": -2,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -4,
+          "status": "OK"
+        }
+      }
+    },
+    {
+      "patient_frame": 175,
+      "instructor_frame": 1861,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": -26,
+          "status": "BAD"
+        },
+        "right_arm": {
+          "diff": 20,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": 2,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": -53,
+          "status": "BAD"
+        },
+        "right_hip": {
+          "diff": 4,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": -12,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": 0,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -2,
+          "status": "OK"
+        }
+      }
+    },
+    {
+      "patient_frame": 180,
+      "instructor_frame": 66,
+      "mirrored": false,
+      "all_ok": true,
+      "joints": {
+        "right_shoulder": {
+          "diff": -21,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": 19,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": -10,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": 0,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": 3,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": 2,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": 1,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -6,
+          "status": "OK"
+        }
+      }
+    },
+    {
+      "patient_frame": 185,
+      "instructor_frame": 64,
+      "mirrored": false,
+      "all_ok": true,
+      "joints": {
+        "right_shoulder": {
+          "diff": -15,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": -11,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": -18,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": -4,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": 2,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": 0,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": 0,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -5,
+          "status": "OK"
+        }
+      }
+    },
+    {
+      "patient_frame": 190,
+      "instructor_frame": 64,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": -26,
+          "status": "BAD"
+        },
+        "right_arm": {
+          "diff": 4,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": -22,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": 2,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": 3,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": -2,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": -1,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -6,
+          "status": "OK"
+        }
+      }
+    },
+    {
+      "patient_frame": 195,
+      "instructor_frame": 1860,
+      "mirrored": false,
+      "all_ok": true,
+      "joints": {
+        "right_shoulder": {
+          "diff": -22,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": -15,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": -18,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": -13,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": 3,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": -1,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": -3,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -3,
+          "status": "OK"
+        }
+      }
+    },
+    {
+      "patient_frame": 200,
+      "instructor_frame": 68,
+      "mirrored": false,
+      "all_ok": true,
+      "joints": {
+        "right_shoulder": {
+          "diff": -12,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": 8,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": -10,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": 2,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": 3,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": -1,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": -2,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -5,
+          "status": "OK"
+        }
+      }
+    },
+    {
+      "patient_frame": 205,
+      "instructor_frame": 65,
+      "mirrored": false,
+      "all_ok": true,
+      "joints": {
+        "right_shoulder": {
+          "diff": -17,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": -2,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": -15,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": 1,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": 4,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": -2,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": 1,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -3,
+          "status": "OK"
+        }
+      }
+    },
+    {
+      "patient_frame": 210,
+      "instructor_frame": 112,
+      "mirrored": false,
+      "all_ok": true,
+      "joints": {
+        "right_shoulder": {
+          "diff": -10,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": 2,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": -7,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": 2,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": 0,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": 0,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": 3,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -3,
+          "status": "OK"
+        }
+      }
+    },
+    {
+      "patient_frame": 215,
+      "instructor_frame": 77,
+      "mirrored": false,
+      "all_ok": true,
+      "joints": {
+        "right_shoulder": {
+          "diff": -6,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": -10,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": -7,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": 4,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": -1,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": 1,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": 1,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -5,
+          "status": "OK"
+        }
+      }
+    },
+    {
+      "patient_frame": 220,
+      "instructor_frame": 80,
+      "mirrored": false,
+      "all_ok": true,
+      "joints": {
+        "right_shoulder": {
+          "diff": -14,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": -24,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": -8,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": -9,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": 4,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": -3,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": 0,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -8,
+          "status": "OK"
+        }
+      }
+    },
+    {
+      "patient_frame": 225,
+      "instructor_frame": 82,
+      "mirrored": false,
+      "all_ok": true,
+      "joints": {
+        "right_shoulder": {
+          "diff": -3,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": 0,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": -1,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": -9,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": 3,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": -2,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": -5,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -14,
+          "status": "OK"
+        }
+      }
+    },
+    {
+      "patient_frame": 230,
+      "instructor_frame": 82,
+      "mirrored": false,
+      "all_ok": true,
+      "joints": {
+        "right_shoulder": {
+          "diff": -5,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": 9,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": -1,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": -8,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": 1,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": 0,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": 0,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -7,
+          "status": "OK"
+        }
+      }
+    },
+    {
+      "patient_frame": 235,
+      "instructor_frame": 1867,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": -6,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": 17,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": 6,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": -27,
+          "status": "BAD"
+        },
+        "right_hip": {
+          "diff": 2,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": -7,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": -6,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -15,
+          "status": "OK"
+        }
+      }
+    },
+    {
+      "patient_frame": 240,
+      "instructor_frame": 1867,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": -4,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": 21,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": 10,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": -28,
+          "status": "BAD"
+        },
+        "right_hip": {
+          "diff": 5,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": -13,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": -15,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -42,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 245,
+      "instructor_frame": 1867,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": -4,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": 10,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": 9,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": -24,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": 3,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": -13,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": -18,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -52,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 250,
+      "instructor_frame": 961,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": 7,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": -8,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": 53,
+          "status": "BAD"
+        },
+        "left_arm": {
+          "diff": 5,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": 6,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": -22,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": -1,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -31,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 255,
+      "instructor_frame": 963,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": -4,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": -10,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": 36,
+          "status": "BAD"
+        },
+        "left_arm": {
+          "diff": -7,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": 7,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": -20,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": 1,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -21,
+          "status": "OK"
+        }
+      }
+    },
+    {
+      "patient_frame": 260,
+      "instructor_frame": 963,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": -1,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": -9,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": 39,
+          "status": "BAD"
+        },
+        "left_arm": {
+          "diff": -7,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": 6,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": -19,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": 1,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -22,
+          "status": "OK"
+        }
+      }
+    },
+    {
+      "patient_frame": 265,
+      "instructor_frame": 938,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": -1,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": 11,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": 56,
+          "status": "BAD"
+        },
+        "left_arm": {
+          "diff": -1,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": 9,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": -22,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": -3,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -25,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 270,
+      "instructor_frame": 1867,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": -56,
+          "status": "BAD"
+        },
+        "right_arm": {
+          "diff": 60,
+          "status": "BAD"
+        },
+        "left_shoulder": {
+          "diff": 1,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": -19,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": 3,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": -11,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": -11,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -33,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 275,
+      "instructor_frame": 1232,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": -2,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": -2,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": 85,
+          "status": "BAD"
+        },
+        "left_arm": {
+          "diff": -1,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": 4,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": -22,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": 1,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -29,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 280,
+      "instructor_frame": 80,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": -23,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": -91,
+          "status": "BAD"
+        },
+        "left_shoulder": {
+          "diff": -5,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": -85,
+          "status": "BAD"
+        },
+        "right_hip": {
+          "diff": 4,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": -11,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": -13,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -38,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 285,
+      "instructor_frame": 80,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": -22,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": -87,
+          "status": "BAD"
+        },
+        "left_shoulder": {
+          "diff": -7,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": -79,
+          "status": "BAD"
+        },
+        "right_hip": {
+          "diff": 3,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": -9,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": -12,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -37,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 290,
+      "instructor_frame": 300,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": 30,
+          "status": "BAD"
+        },
+        "right_arm": {
+          "diff": -79,
+          "status": "BAD"
+        },
+        "left_shoulder": {
+          "diff": 60,
+          "status": "BAD"
+        },
+        "left_arm": {
+          "diff": -9,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": 9,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": -14,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": -6,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -28,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 295,
+      "instructor_frame": 300,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": 32,
+          "status": "BAD"
+        },
+        "right_arm": {
+          "diff": -80,
+          "status": "BAD"
+        },
+        "left_shoulder": {
+          "diff": 60,
+          "status": "BAD"
+        },
+        "left_arm": {
+          "diff": -8,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": 10,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": -16,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": -3,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -25,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 300,
+      "instructor_frame": 80,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": -23,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": -73,
+          "status": "BAD"
+        },
+        "left_shoulder": {
+          "diff": -10,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": -71,
+          "status": "BAD"
+        },
+        "right_hip": {
+          "diff": 5,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": -11,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": -10,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -35,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 305,
+      "instructor_frame": 80,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": -19,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": -73,
+          "status": "BAD"
+        },
+        "left_shoulder": {
+          "diff": -11,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": -65,
+          "status": "BAD"
+        },
+        "right_hip": {
+          "diff": 5,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": -8,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": -5,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -25,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 310,
+      "instructor_frame": 80,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": -19,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": -76,
+          "status": "BAD"
+        },
+        "left_shoulder": {
+          "diff": -14,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": -72,
+          "status": "BAD"
+        },
+        "right_hip": {
+          "diff": 4,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": -8,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": -8,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -28,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 315,
+      "instructor_frame": 80,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": -19,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": -90,
+          "status": "BAD"
+        },
+        "left_shoulder": {
+          "diff": -11,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": -81,
+          "status": "BAD"
+        },
+        "right_hip": {
+          "diff": 6,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": -12,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": -9,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -36,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 320,
+      "instructor_frame": 1258,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": 15,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": -5,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": 80,
+          "status": "BAD"
+        },
+        "left_arm": {
+          "diff": -2,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": 8,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": -23,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": 1,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -30,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 325,
+      "instructor_frame": 961,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": 42,
+          "status": "BAD"
+        },
+        "right_arm": {
+          "diff": -7,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": 66,
+          "status": "BAD"
+        },
+        "left_arm": {
+          "diff": 0,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": 8,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": -19,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": 1,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -30,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 330,
+      "instructor_frame": 1235,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": 20,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": -2,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": 83,
+          "status": "BAD"
+        },
+        "left_arm": {
+          "diff": -8,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": 5,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": -19,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": 3,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -31,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 335,
+      "instructor_frame": 961,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": 39,
+          "status": "BAD"
+        },
+        "right_arm": {
+          "diff": -6,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": 67,
+          "status": "BAD"
+        },
+        "left_arm": {
+          "diff": 0,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": 10,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": -23,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": 1,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -31,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 340,
+      "instructor_frame": 961,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": 39,
+          "status": "BAD"
+        },
+        "right_arm": {
+          "diff": -7,
+          "status": "OK"
+        },
+        "left_shoulder": {
+          "diff": 68,
+          "status": "BAD"
+        },
+        "left_arm": {
+          "diff": 1,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": 9,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": -23,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": 1,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -32,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 345,
+      "instructor_frame": 80,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": -23,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": -85,
+          "status": "BAD"
+        },
+        "left_shoulder": {
+          "diff": -7,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": -87,
+          "status": "BAD"
+        },
+        "right_hip": {
+          "diff": 5,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": -10,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": -10,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -32,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 350,
+      "instructor_frame": 80,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": -26,
+          "status": "BAD"
+        },
+        "right_arm": {
+          "diff": -85,
+          "status": "BAD"
+        },
+        "left_shoulder": {
+          "diff": -4,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": -86,
+          "status": "BAD"
+        },
+        "right_hip": {
+          "diff": 7,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": -14,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": -11,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -37,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 355,
+      "instructor_frame": 80,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": -24,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": -87,
+          "status": "BAD"
+        },
+        "left_shoulder": {
+          "diff": -6,
+          "status": "OK"
+        },
+        "left_arm": {
+          "diff": -83,
+          "status": "BAD"
+        },
+        "right_hip": {
+          "diff": 4,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": -10,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": -9,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -33,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 360,
+      "instructor_frame": 1615,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": 41,
+          "status": "BAD"
+        },
+        "right_arm": {
+          "diff": -105,
+          "status": "BAD"
+        },
+        "left_shoulder": {
+          "diff": 57,
+          "status": "BAD"
+        },
+        "left_arm": {
+          "diff": -6,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": 10,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": -19,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": -4,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -34,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 365,
+      "instructor_frame": 1615,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": 33,
+          "status": "BAD"
+        },
+        "right_arm": {
+          "diff": -98,
+          "status": "BAD"
+        },
+        "left_shoulder": {
+          "diff": 55,
+          "status": "BAD"
+        },
+        "left_arm": {
+          "diff": -8,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": 13,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": -21,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": -7,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -33,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 370,
+      "instructor_frame": 300,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": 17,
+          "status": "OK"
+        },
+        "right_arm": {
+          "diff": -74,
+          "status": "BAD"
+        },
+        "left_shoulder": {
+          "diff": 58,
+          "status": "BAD"
+        },
+        "left_arm": {
+          "diff": -3,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": 13,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": -21,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": -5,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -32,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 375,
+      "instructor_frame": 300,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": 26,
+          "status": "BAD"
+        },
+        "right_arm": {
+          "diff": -79,
+          "status": "BAD"
+        },
+        "left_shoulder": {
+          "diff": 59,
+          "status": "BAD"
+        },
+        "left_arm": {
+          "diff": -8,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": 13,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": -22,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": -5,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -33,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 380,
+      "instructor_frame": 300,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": 32,
+          "status": "BAD"
+        },
+        "right_arm": {
+          "diff": -79,
+          "status": "BAD"
+        },
+        "left_shoulder": {
+          "diff": 55,
+          "status": "BAD"
+        },
+        "left_arm": {
+          "diff": -7,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": 15,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": -22,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": -6,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -33,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 385,
+      "instructor_frame": 300,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": 32,
+          "status": "BAD"
+        },
+        "right_arm": {
+          "diff": -79,
+          "status": "BAD"
+        },
+        "left_shoulder": {
+          "diff": 56,
+          "status": "BAD"
+        },
+        "left_arm": {
+          "diff": -8,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": 15,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": -22,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": -6,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -33,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 390,
+      "instructor_frame": 300,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": 32,
+          "status": "BAD"
+        },
+        "right_arm": {
+          "diff": -79,
+          "status": "BAD"
+        },
+        "left_shoulder": {
+          "diff": 56,
+          "status": "BAD"
+        },
+        "left_arm": {
+          "diff": -7,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": 14,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": -22,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": -5,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -33,
+          "status": "BAD"
+        }
+      }
+    },
+    {
+      "patient_frame": 395,
+      "instructor_frame": 300,
+      "mirrored": false,
+      "all_ok": false,
+      "joints": {
+        "right_shoulder": {
+          "diff": 33,
+          "status": "BAD"
+        },
+        "right_arm": {
+          "diff": -82,
+          "status": "BAD"
+        },
+        "left_shoulder": {
+          "diff": 55,
+          "status": "BAD"
+        },
+        "left_arm": {
+          "diff": -7,
+          "status": "OK"
+        },
+        "right_hip": {
+          "diff": 12,
+          "status": "OK"
+        },
+        "right_leg": {
+          "diff": -19,
+          "status": "OK"
+        },
+        "left_hip": {
+          "diff": -4,
+          "status": "OK"
+        },
+        "left_leg": {
+          "diff": -34,
+          "status": "BAD"
+        }
+      }
+    }
+  ]
+}
